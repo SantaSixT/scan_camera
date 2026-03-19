@@ -1,0 +1,13 @@
+# .gitignore
+
+# Ignorer les rapports d'audit (Sécurité des données / OpSec)
+*.csv
+
+# Ignorer les dossiers d'environnement virtuel Python
+sec_env/
+venv/
+env/
+
+# Ignorer les caches Python
+__pycache__/
+*.pyc
